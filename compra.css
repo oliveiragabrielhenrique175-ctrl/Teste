@@ -1,0 +1,335 @@
+/* ============================================
+   COMPRA.CSS - LOJA POKÉMON MODERNA
+   ============================================ */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+
+    background: linear-gradient(
+        135deg,
+        #667eea 0%,
+        #764ba2 100%
+    );
+
+    min-height: 100vh;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* CARRINHO */
+.carrinho {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #ff6b6b,
+        #ff8e8e
+    );
+
+    color: white;
+
+    padding: 1rem 1.5rem;
+
+    border-radius: 50px;
+
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    font-weight: 700;
+
+    z-index: 1000;
+
+    transition: all 0.3s ease;
+
+    min-width: 180px;
+
+    justify-content: center;
+}
+
+.carrinho:hover {
+    transform: scale(1.05);
+}
+
+/* HEADER */
+.header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.header-title {
+    font-size: clamp(
+        2.5rem,
+        6vw,
+        4rem
+    );
+
+    background: linear-gradient(
+        135deg,
+        #ff6b6b,
+        #4ecdc4,
+        #45b7d1
+    );
+
+    background-clip: text; /* CORREÇÃO */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    margin-bottom: 0.5rem;
+}
+
+.header-subtitle {
+    color: #666;
+    font-size: 1.3rem;
+}
+
+/* NAV */
+.nav {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 1rem 0;
+}
+
+.nav-link {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+
+    padding: 0.75rem 2rem;
+
+    background: linear-gradient(
+        135deg,
+        #ff6b6b,
+        #4ecdc4
+    );
+
+    border-radius: 50px;
+
+    transition: all 0.3s ease;
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    max-width: 250px;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+
+/* MAIN */
+.main {
+    padding: 3rem 0;
+}
+
+/* FILTROS */
+.filters {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.search-box input {
+    padding: 1rem 1.5rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 50px;
+    font-size: 1rem;
+    width: 300px;
+    max-width: 100%;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #ff6b6b;
+}
+
+/* TÍTULO */
+.section-title {
+    text-align: center;
+
+    font-size: clamp(
+        2rem,
+        5vw,
+        3rem
+    );
+
+    margin-bottom: 3rem;
+
+    color: white;
+}
+
+/* GRID */
+.produtos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(350px, 1fr)
+        );
+
+    gap: 2rem;
+}
+
+/* PRODUTO */
+.produto {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 24px;
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 40px
+        rgba(0, 0, 0, 0.1);
+
+    transition: all 0.4s ease;
+}
+
+.produto:hover {
+    transform: translateY(-10px);
+}
+
+/* IMAGEM */
+.produto-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.produto-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.produto:hover img {
+    transform: scale(1.1);
+}
+
+/* INFO */
+.produto-info {
+    padding: 2rem;
+}
+
+.produto-nome {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.produto-desc {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.produto-preco {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ff6b6b;
+    margin-bottom: 1.5rem;
+}
+
+/* BOTÕES */
+.produto-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-adicionar,
+.btn-comprar {
+    flex: 1;
+
+    padding: 1rem 1.5rem;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-weight: 700;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.btn-adicionar {
+    background: linear-gradient(
+        135deg,
+        #4ecdc4,
+        #44a08d
+    );
+
+    color: white;
+}
+
+.btn-comprar {
+    background: linear-gradient(
+        135deg,
+        #ff6b6b,
+        #ff8e8e
+    );
+
+    color: white;
+}
+
+.btn-adicionar:hover,
+.btn-comprar:hover {
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+.footer {
+    background: rgba(0, 0, 0, 0.95);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .produtos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carrinho {
+        right: 10px;
+        top: 10px;
+        padding: 0.8rem 1rem;
+        font-size: 0.9rem;
+    }
+
+}

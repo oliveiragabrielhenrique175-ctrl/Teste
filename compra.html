@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compre cartas Pokémon raras! Pikachu, Charizard, Articuno e muito mais. Frete grátis acima de R$200.">
+    <title>Loja Pokémon 🛒 - Cartas Raras e Colecionáveis</title>
+    
+    <link rel="preload" href="https://assets.pokemon.com/assets/cms2/img/pokedex/full/025.png" as="image">
+    <link rel="stylesheet" href="compra.css">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+    <!-- Skip link acessibilidade -->
+    <a href="#main-content" class="skip-link">Ir para conteúdo principal</a>
+
+    <!-- CARRINHO FLUTUANTE -->
+    <div id="carrinho" class="carrinho" aria-live="polite" aria-label="Carrinho de compras">
+        <div class="carrinho-icon">🛒</div>
+        <span id="carrinho-count">0</span>
+        <span id="carrinho-total">R$ 0,00</span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="header-title">
+                    <a href="compra.html">Loja Pokémon 🛒</a>
+                </h1>
+                <p class="header-subtitle">As melhores cartas para sua coleção!</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGAÇÃO -->
+    <nav class="nav" aria-label="Navegação">
+        <div class="container">
+            <a href="poke.html" class="nav-link" aria-label="Voltar para página inicial">
+                ← Voltar para Início
+            </a>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="main-content" class="main">
+        <div class="container">
+            <!-- FILTROS E BUSCA -->
+            <div class="filters">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="🔍 Buscar cartas..." aria-label="Buscar produtos">
+                </div>
+                <select id="filter-price" aria-label="Filtrar por preço">
+                    <option value="">Todos os Preços</option>
+                    <option value="0-50">R$ 0 - 50</option>
+                    <option value="50-100">R$ 50 - 100</option>
+                    <option value="100+">R$ 100+</option>
+                </select>
+            </div>
+
+            <!-- PRODUTOS -->
+            <section class="produtos-section" aria-labelledby="produtos-title">
+                <h2 id="produtos-title" class="section-title">Produtos Disponíveis</h2>
+                
+                <div class="produtos-grid" id="produtos-grid">
+                    <!-- PRODUTO 1 -->
+                    <article class="produto" data-preco="19.90" data-nome="Pikachu">
+                        <div class="produto-image">
+                            <img 
+                                src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/025.png"
+                                alt="Carta Pikachu - Pokémon elétrico clássico"
+                                loading="lazy"
+                            >
+                            <div class="produto-badge">Clássico</div>
+                        </div>
+                        
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Carta Pikachu</h3>
+                            <p class="produto-desc">
+                                Carta clássica para colecionadores. 
+                                <strong>Perfeita para iniciantes!</strong>
+                            </p>
+                            <div class="produto-preco">R$ <span class="preco-valor">19,90</span></div>
+                            
+                            <div class="produto-actions">
+                                <button 
+                                    class="btn-adicionar" 
+                                    data-produto="Pikachu"
+                                    data-preco="19.90"
+                                    aria-label="Adicionar Pikachu ao carrinho"
+                                >
+                                    <span>Adicionar ao Carrinho</span>
+                                    <svg class="icon-plus" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                    </svg>
+                                </button>
+                                
+                                <button class="btn-comprar" data-produto="Pikachu" data-preco="19.90">
+                                    Comprar Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRODUTO 2 -->
+                    <article class="produto" data-preco="99.90" data-nome="Charizard">
+                        <div class="produto-image">
+                            <img 
+                                src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/006.png"
+                                alt="Carta Charizard - Pokémon lendário de fogo"
+                                loading="lazy"
+                            >
+                            <div class="produto-badge destaque">Raro</div>
+                        </div>
+                        
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Carta Charizard</h3>
+                            <p class="produto-desc">
+                                Carta poderosa do tipo fogo. 
+                                <strong>Item de coleção premium!</strong>
+                            </p>
+                            <div class="produto-preco">R$ <span class="preco-valor">99,90</span></div>
+                            
+                            <div class="produto-actions">
+                                <button 
+                                    class="btn-adicionar" 
+                                    data-produto="Charizard"
+                                    data-preco="99.90"
+                                    aria-label="Adicionar Charizard ao carrinho"
+                                >
+                                    <span>Adicionar ao Carrinho</span>
+                                    <svg class="icon-plus" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                    </svg>
+                                </button>
+                                
+                                <button class="btn-comprar" data-produto="Charizard" data-preco="99.90">
+                                    Comprar Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRODUTO 3 -->
+data-preco="49.90" data-nome="Articuno">
+                        <div class="prod                    <article class="produto" uto-image">
+                            <img 
+                                src="articuno-pokemonmmmmmmm.gif"
+                                alt="Carta Articuno - Pokémon lendário do tipo gelo"
+                                loading="lazy"
+                            >
+                            <div class="produto-badge">Lendário</div>
+                        </div>
+                        
+                        <div class="produto-info">
+                            <h3 class="produto-nome">Carta Articuno</h3>
+                            <p class="produto-desc">
+                                Pokémon lendário do tipo gelo. 
+                                <strong>Extremamente raro!</strong>
+                            </p>
+                            <div class="produto-preco">R$ <span class="preco-valor">49,90</span></div>
+                            
+                            <div class="produto-actions">
+                                <button 
+                                    class="btn-adicionar" 
+                                    data-produto="Articuno"
+                                    data-preco="49.90"
+                                    aria-label="Adicionar Articuno ao carrinho"
+                                >
+                                    <span>Adicionar ao Carrinho</span>
+                                    <svg class="icon-plus" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                    </svg>
+                                </button>
+                                
+                                <button class="btn-comprar" data-produto="Articuno" data-preco="49.90">
+                                    Comprar Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                🚀 Sistema de compras em desenvolvimento | 
+                Frete grátis acima de R$200 | 
+                <a href="contato.html">Fale conosco</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

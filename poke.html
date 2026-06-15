@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Loja oficial de cartas e jogos Pokémon. Monte sua coleção com produtos raros e exclusivos!">
+    <meta name="keywords" content="Pokémon, cartas Pokémon, loja Pokémon, jogos Pokémon">
+    <meta name="author" content="Loja Pokémon">
+    <title>Sua Jornada Pokémon - Loja Oficial de Cartas e Jogos</title>
+    
+    <!-- Pré-carregamento de imagens críticas -->
+    <link rel="preload" href="espeon-pokemon.gif" as="image">
+    <link rel="preload" href="pokemon.gif" as="image">
+    
+    <link rel="stylesheet" href="poke3.css">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+    <!-- Skip to content para acessibilidade -->
+    <a href="#main-content" class="skip-link">Ir para conteúdo principal</a>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="header-title">
+                    <a href="index.html" aria-label="Página inicial da Sua Jornada Pokémon">
+                        Sua Jornada Pokémon
+                    </a>
+                </h1>
+                
+                <p class="header-subtitle">
+                    Bem-vindo à nossa loja de cartas e jogos Pokémon. 
+                    Explore os produtos e monte sua coleção!
+                </p>
+
+                <!-- LOGO -->
+                <div class="logo">
+                    <img 
+                        src="espeon-pokemon.gif" 
+                        alt="Logo Espeon - Sua Jornada Pokémon"
+                        width="120" 
+                        height="120"
+                        loading="eager"
+                    >
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav class="nav" aria-label="Navegação principal">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="26.html" aria-label="Visitar Pokechu">Pokechu</a></li>
+                <li><a href="compra.html" aria-label="Ir para loja de compra">Loja de Compra 🛒</a></li>
+                <li><a href="https://www.copagloja.com.br/pokemon" target="_blank" rel="noopener noreferrer" aria-label="Ver cartas Pokémon (abre em nova aba)">Cartas Pokémon</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="main-content" class="main">
+        <!-- DESTAQUE -->
+        <section class="highlight-section" aria-labelledby="highlight-title">
+            <div class="container">
+                <header>
+                    <h2 id="highlight-title" class="section-title">Destaque da Semana</h2>
+                </header>
+                
+                <div class="highlight-content">
+                    <div class="highlight-image">
+                        <img 
+                            src="pokemon.gif"
+                            alt="Promoção especial: Novas cartas raras Pokémon"
+                            width="300" 
+                            height="300"
+                            loading="lazy"
+                        >
+                    </div>
+                    
+                    <div class="highlight-text">
+                        <p>
+                            🔥 <strong>Novas cartas raras chegaram!</strong><br>
+                            Não perca essa oportunidade única!
+                        </p>
+                        
+                        <a href="compra.html" class="cta-button" aria-label="Ir para loja de compra">
+                            <span>Ir para Loja 🛒</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M7 18c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2V8H7v10zm-5-2v-5h5v5H2zM9 5v3h10V5c0-1.1-.9-2-2-2H9z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="about-section" aria-labelledby="about-title">
+            <div class="container">
+                <header>
+                    <h2 id="about-title" class="section-title">Sobre a Loja</h2>
+                </header>
+                
+                <div class="about-content">
+                    <p>
+                        Nossa loja foi criada especialmente para <strong>fãs de Pokémon</strong>. 
+                        Aqui você encontra cartas raras, jogos exclusivos e itens colecionáveis 
+                        de todas as gerações. Comece sua jornada hoje!
+                    </p>
+                    
+                    <ul class="features-list" role="list">
+                        <li>✅ Cartas autênticas e raras</li>
+                        <li>✅ Frete grátis acima de R$200</li>
+                        <li>✅ Garantia de originalidade</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>
+                    &copy; <span id="current-year"></span> Sua Jornada Pokémon<br>
+                    <small>Todos os direitos reservados | CNPJ: 00.000.000/0001-00</small>
+                </p>
+                
+                <div class="footer-links">
+                    <a href="privacidade.html">Política de Privacidade</a>
+                    <a href="termos.html">Termos de Uso</a>
+                    <a href="contato.html">Contato</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: powderblue;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    margin: 20px;
+    color: white;
+}
+
+/* HEADER / TOPO */
+.topo {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    padding: 12px 20px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    border: 2px solid white;
+
+    transition: transform 0.3s;
+}
+
+.logo img:hover {
+    transform: scale(1.1);
+}
+
+/* MENU */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #00d4ff;
+}
+
+/* BUSCA */
+.busca {
+    display: flex;
+    gap: 5px;
+}
+
+.busca input {
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+}
+
+.busca button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00d4ff;
+    cursor: pointer;
+}
+
+.busca button:hover {
+    background-color: #009ec3;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+}
+
+/* BLOCOS */
+.Bloco1,
+.Bloco2 {
+    margin-bottom: 20px;
+}
+
+.Caixa1,
+.Caixa2 {
+    background-color: rgba(0,0,0,0.2);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* CARDS */
+.card {
+    background-color: rgba(0,0,0,0.2);
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+
+    text-align: center;
+
+    margin: 20px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+    display: inline-block;
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* ROLETA */
+.roleta-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+
+    margin: 20px auto;
+}
+
+.roleta {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+    border: 5px solid black;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    transition: transform 3s ease-out;
+}
+
+.escudo {
+    width: 50%;
+    height: 50%;
+
+    object-fit: contain;
+
+    padding: 10px;
+}
+
+/* SETA */
+.seta {
+    position: absolute;
+
+    top: -20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 0;
+    height: 0;
+
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 30px solid red;
+}
+
+/* BOTÃO */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+
+    border-radius: 8px;
+    border: none;
+
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0a0a0a;
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    margin-top: 20px;
+}
+
+footer a {
+    color: #00d4ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #009ec3;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .topo {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .card {
+        display: block;
+        margin: 20px auto;
+    }
+
+}
